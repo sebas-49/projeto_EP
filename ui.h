@@ -11,7 +11,7 @@
 
 #define UI_CELL_WIDTH   9       /* Cada célula ocupa sempre 9 caracteres.              */
 #define UI_MIN_COLS    95       /* Largura mínima do terminal para caber o tabuleiro.  */
-#define UI_BOARD_LINES 14       /* Altura da janela de cima (board_win).               */
+#define UI_BOARD_LINES 20       /* Altura da janela de cima (board_win).               */
 #define UI_CMD_LINES    6       /* Altura da janela de baixo (cmd_win).                */
 
 /* As duas "molduras" do ecrã.                                              */
