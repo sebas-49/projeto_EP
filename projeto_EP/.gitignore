@@ -1,7 +1,0 @@
-*.o
-sudoku
-ola
-valgrind.log
-test_board
-test_parser
-test_storage
